@@ -1,0 +1,11 @@
+# Ignore the massive brainstorming file to keep context lean
+FULL_MOOL.txt
+
+# Ignore editor metadata
+.vscode/
+.idea/
+
+# Ignore build artifacts
+/target/
+node_modules/
+__pycache__/

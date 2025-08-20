@@ -1,0 +1,33 @@
+# ---- General ----
+.DS_Store
+Thumbs.db
+*.log
+
+# ---- Node / JavaScript ----
+node_modules/
+.npm/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+
+# ---- Rust ----
+/target/
+Cargo.lock
+
+# ---- Editor & IDE metadata ----
+.vscode/
+.idea/
+
+# ---- Environment & Secrets ----
+.env
+.env.*
+
+# ---- Cursor & Large Raw Data ----
+.cursor_history/
+FULL_MOOL.txt
+
+# ---- OS Generated ----
+*.swp
+*~
